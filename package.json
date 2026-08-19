@@ -1,0 +1,18 @@
+{
+  "name": "aula4",
+  "version": "1.0.0",
+  "description": "",
+ 
+  
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+   "main": "app.js",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+    
+  }
+}
